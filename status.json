@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-26T13:16:13.999Z",
+  "mode": "official_rehearsal_2026",
+  "automaticUpdates": false,
+  "congress": {
+    "source": "Simulacro oficial 18N · Datos de prueba",
+    "voters": 24682234,
+    "version": "18n-130",
+    "sequence": 130,
+    "sourceUrl": null,
+    "countedPct": 98.54,
+    "turnoutPct": 69.66,
+    "publishedAt": "2026-11-19T12:12:19.543Z",
+    "countedCensus": 35431297,
+    "countedMetric": "Censo escrutado",
+    "turnoutMetric": "Participación sobre el censo escrutado",
+    "sourceTimestamp": "2026-11-18T20:26:00.000Z"
+  },
+  "senate": {
+    "source": "Simulacro oficial 18N · Datos de prueba",
+    "voters": 24562823,
+    "version": "18n-61",
+    "sequence": 61,
+    "sourceUrl": null,
+    "countedPct": 97.69,
+    "turnoutPct": 69.92,
+    "publishedAt": "2026-11-19T12:12:19.479Z",
+    "countedCensus": 35125962,
+    "countedMetric": "Censo escrutado",
+    "turnoutMetric": "Participación sobre el censo escrutado",
+    "sourceTimestamp": "2026-11-18T20:31:00.000Z"
+  },
+  "file": "index.html",
+  "sha256": "d192996f4c428f54c386914cf64a968d95f90cb71f02b44e75f0ded0b66b2530",
+  "bytes": 1959740
+}
